@@ -111,6 +111,7 @@ Keep solving. Keep learning. Keep improving. 🚀
 ## Database
 |  |
 | ------- |
+| [0584-find-customer-referee](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/0584-find-customer-referee) |
 | [1148-article-views-i](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/1148-article-views-i) |
 | [1683-invalid-tweets](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/1757-recyclable-and-low-fat-products) |
