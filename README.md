@@ -108,4 +108,8 @@ Keep solving. Keep learning. Keep improving. 🚀
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/0043-multiply-strings) |
+## Database
+|  |
+| ------- |
+| [1148-article-views-i](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/1148-article-views-i) |
 <!---LeetCode Topics End-->
