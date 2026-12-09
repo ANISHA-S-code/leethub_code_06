@@ -111,6 +111,7 @@ Keep solving. Keep learning. Keep improving. 🚀
 ## Database
 |  |
 | ------- |
+| [0196-delete-duplicate-emails](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/0196-delete-duplicate-emails) |
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/0570-managers-with-at-least-5-direct-reports) |
 | [0584-find-customer-referee](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/0584-find-customer-referee) |
 | [1068-product-sales-analysis-i](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/1068-product-sales-analysis-i) |
