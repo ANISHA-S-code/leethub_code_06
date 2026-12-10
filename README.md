@@ -116,6 +116,7 @@ Keep solving. Keep learning. Keep improving. 🚀
 | [0584-find-customer-referee](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/0584-find-customer-referee) |
 | [1068-product-sales-analysis-i](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/1068-product-sales-analysis-i) |
 | [1148-article-views-i](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/1148-article-views-i) |
+| [1251-average-selling-price](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/1251-average-selling-price) |
 | [1280-students-and-examinations](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/1280-students-and-examinations) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1517-find-users-with-valid-e-mails](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/1517-find-users-with-valid-e-mails) |
