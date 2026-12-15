@@ -86,6 +86,7 @@ Keep solving. Keep learning. Keep improving. 🚀
 ## String
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/0012-integer-to-roman) |
 | [0022-generate-parentheses](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/0022-generate-parentheses) |
 | [0043-multiply-strings](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/0043-multiply-strings) |
 ## Dynamic Programming
@@ -103,6 +104,7 @@ Keep solving. Keep learning. Keep improving. 🚀
 ## Math
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/0012-integer-to-roman) |
 | [0043-multiply-strings](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/0043-multiply-strings) |
 ## Simulation
 |  |
@@ -127,4 +129,8 @@ Keep solving. Keep learning. Keep improving. 🚀
 | [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/1731-the-number-of-employees-which-report-to-each-employee) |
 | [1757-recyclable-and-low-fat-products](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/1757-recyclable-and-low-fat-products) |
 | [1934-confirmation-rate](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/1934-confirmation-rate) |
+## Hash Table
+|  |
+| ------- |
+| [0012-integer-to-roman](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/0012-integer-to-roman) |
 <!---LeetCode Topics End-->
