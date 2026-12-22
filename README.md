@@ -137,8 +137,17 @@ Keep solving. Keep learning. Keep improving. 🚀
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/0035-search-insert-position) |
+| [0994-rotting-oranges](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/0994-rotting-oranges) |
 ## Binary Search
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/0035-search-insert-position) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0994-rotting-oranges](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/0994-rotting-oranges) |
+## Matrix
+|  |
+| ------- |
+| [0994-rotting-oranges](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/0994-rotting-oranges) |
 <!---LeetCode Topics End-->
