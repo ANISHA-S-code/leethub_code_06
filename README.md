@@ -150,4 +150,20 @@ Keep solving. Keep learning. Keep improving. 🚀
 |  |
 | ------- |
 | [0994-rotting-oranges](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/0994-rotting-oranges) |
+## Linked List
+|  |
+| ------- |
+| [0234-palindrome-linked-list](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/0234-palindrome-linked-list) |
+## Two Pointers
+|  |
+| ------- |
+| [0234-palindrome-linked-list](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/0234-palindrome-linked-list) |
+## Stack
+|  |
+| ------- |
+| [0234-palindrome-linked-list](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/0234-palindrome-linked-list) |
+## Recursion
+|  |
+| ------- |
+| [0234-palindrome-linked-list](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/0234-palindrome-linked-list) |
 <!---LeetCode Topics End-->
