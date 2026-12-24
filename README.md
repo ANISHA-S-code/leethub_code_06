@@ -146,6 +146,7 @@ Keep solving. Keep learning. Keep improving. 🚀
 |  |
 | ------- |
 | [0994-rotting-oranges](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/0994-rotting-oranges) |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/1319-number-of-operations-to-make-network-connected) |
 ## Matrix
 |  |
 | ------- |
@@ -166,4 +167,16 @@ Keep solving. Keep learning. Keep improving. 🚀
 |  |
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/0234-palindrome-linked-list) |
+## Depth-First Search
+|  |
+| ------- |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/1319-number-of-operations-to-make-network-connected) |
+## Union-Find
+|  |
+| ------- |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/1319-number-of-operations-to-make-network-connected) |
+## Graph Theory
+|  |
+| ------- |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/1319-number-of-operations-to-make-network-connected) |
 <!---LeetCode Topics End-->
