@@ -106,6 +106,7 @@ Keep solving. Keep learning. Keep improving. 🚀
 | ------- |
 | [0012-integer-to-roman](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/0012-integer-to-roman) |
 | [0043-multiply-strings](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/0043-multiply-strings) |
+| [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [2652-sum-multiples](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/2652-sum-multiples) |
 ## Simulation
 |  |
