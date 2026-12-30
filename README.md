@@ -140,6 +140,7 @@ Keep solving. Keep learning. Keep improving. 🚀
 | ------- |
 | [0035-search-insert-position](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/0035-search-insert-position) |
 | [0994-rotting-oranges](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/0994-rotting-oranges) |
+| [1480-running-sum-of-1d-array](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/1480-running-sum-of-1d-array) |
 ## Binary Search
 |  |
 | ------- |
@@ -181,4 +182,8 @@ Keep solving. Keep learning. Keep improving. 🚀
 |  |
 | ------- |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/1319-number-of-operations-to-make-network-connected) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
