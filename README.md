@@ -106,12 +106,14 @@ Keep solving. Keep learning. Keep improving. 🚀
 | ------- |
 | [0012-integer-to-roman](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/0012-integer-to-roman) |
 | [0043-multiply-strings](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/0043-multiply-strings) |
+| [0258-add-digits](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/0258-add-digits) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [2652-sum-multiples](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/2652-sum-multiples) |
 ## Simulation
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/0043-multiply-strings) |
+| [0258-add-digits](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/0258-add-digits) |
 ## Database
 |  |
 | ------- |
@@ -186,4 +188,8 @@ Keep solving. Keep learning. Keep improving. 🚀
 |  |
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/1480-running-sum-of-1d-array) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/ANISHA-S-code/leetsync_code_06/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
